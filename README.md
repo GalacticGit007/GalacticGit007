@@ -1,11 +1,9 @@
 <!-- SPACE EXPLORATION HEADER -->
 <div align="center">
-  <img src="assets/space-banner.png" width="100%" alt="A journey through deep space">
-
-  <br>
-
-  <h1>GALACTIC GIT 007</h1>
-
+  <img src="assets/space-banner.gif"
+       width="100%"
+       alt="Galactic Git 007 - Space Explorer">
+       
   <h3>Exploring, experimenting, and figuring things out.</h3>
 
   <p>
@@ -16,6 +14,7 @@
   <br>
 
   <img src="https://img.shields.io/badge/STATUS-ALWAYS%20EXPLORING-2563EB?style=flat-square" alt="Always exploring">
+  
 </div>
 
 ---
