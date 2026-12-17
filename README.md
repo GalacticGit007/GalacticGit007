@@ -1,39 +1,79 @@
-# Abhinav T A
+<!-- SPACE EXPLORATION HEADER -->
+<div align="center">
+  <img src="assets/space-banner.png" width="100%" alt="A journey through deep space">
 
-### Exploring, experimenting, and figuring things out.
+  <br>
 
-Welcome to my corner of GitHub.
+  <h1>GALACTIC GIT 007</h1>
 
-I'm someone who enjoys exploring technology, trying unfamiliar tools, understanding how things work, and occasionally turning an idea into something interesting.
+  <h3>Exploring, experimenting, and figuring things out.</h3>
 
-There isn't a fixed roadmap here. Just curiosity, experiments, and a continuous stream of things to discover.
+  <p>
+    A little corner of the internet where curiosity turns into experiments,
+    ideas turn into projects, and there's always something new to discover.
+  </p>
 
----
+  <br>
 
-### What I'm Exploring
-
-- Linux and system administration
-- Networking and infrastructure
-- Cloud and container technologies
-- Automation and scripting
-- Embedded systems and other interesting rabbit holes
-
-### Things I've Tinkered With
-
-Linux · Bash · Docker · Kubernetes · Python · ESP32 · n8n
-
-### What's in This Space?
-
-A collection of projects, experiments, personal labs, useful scripts, and things I've built while learning.
-
-Some are practical. Some are experimental. Some started simply because I was curious.
-
-That's pretty much the idea.
+  <img src="https://img.shields.io/badge/STATUS-ALWAYS%20EXPLORING-2563EB?style=flat-square" alt="Always exploring">
+</div>
 
 ---
 
-### The Philosophy
+## 01 / Current Coordinates
 
-*Stay curious. Explore freely. Learn continuously.*
+No fixed destination. Just following curiosity across different areas of technology.
 
-More to come.
+| Area | Exploring |
+|:--|:--|
+| Systems | Linux, Bash, System Administration |
+| Networking | Routing, Switching, Network Infrastructure |
+| Infrastructure | Docker, Kubernetes, Cloud |
+| Automation | Python, JavaScript, n8n |
+| Embedded | ESP32 and hardware experiments |
+
+---
+
+## 02 / Expedition Log
+
+A collection of things I've been working on, experimenting with, or exploring.
+
+| Project | Description |
+|:--|:--|
+| [Linux Home Lab](https://github.com/GalacticGit007/Linux-Home-Lab) | Personal Linux experiments |
+| [SRE K3s Task Platform](https://github.com/GalacticGit007/sre-k3s-task-platform) | An infrastructure-related project |
+| [Basic Bash Scripts](https://github.com/GalacticGit007/Basic-Bash-Scripts) | Useful scripts and small experiments |
+| [n8n Queue Mode](https://github.com/GalacticGit007/n8n-queue-mode) | Automation experiments |
+| [Mock Exam Portal](https://github.com/GalacticGit007/Mock-Exam-Portal) | A JavaScript project |
+
+---
+
+## 03 / The Observatory
+
+Some technologies I've crossed paths with along the way.
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,python,js,html,css,git,vscode&theme=dark" alt="Technologies explored">
+
+</div>
+
+---
+
+## 04 / Transmission Log
+
+Things don't always go according to plan. Some experiments become projects, some become lessons, and some lead to entirely new directions.
+
+This repository is a living record of that journey.
+
+---
+
+<div align="center">
+
+  <h3>THE NEXT DESTINATION IS UNKNOWN.</h3>
+
+  <p><i>Stay curious. Explore freely. Learn continuously.</i></p>
+
+  <sub>End of transmission.</sub>
+
+</div>
