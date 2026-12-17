@@ -40,9 +40,10 @@ A collection of things I've been working on, experimenting with, or exploring.
 | Project | Description |
 |:--|:--|
 | [Linux Home Lab](https://github.com/GalacticGit007/Linux-Home-Lab) | Personal Linux experiments |
-| [SRE K3s Task Platform](https://github.com/GalacticGit007/sre-k3s-task-platform) | An infrastructure-related project |
+| [Packet Tracer Lab](https://github.com/GalacticGit007/Packet-Tracer-Labs.git) | Personal Packet Tracer learnings |
 | [Basic Bash Scripts](https://github.com/GalacticGit007/Basic-Bash-Scripts) | Useful scripts and small experiments |
-| [n8n Queue Mode](https://github.com/GalacticGit007/n8n-queue-mode) | Automation experiments |
+| [n8n Queue Mode](https://github.com/GalacticGit007/n8n-queue-mode) |
+| [SRE K3s Task Platform](https://github.com/GalacticGit007/sre-k3s-task-platform) | An infrastructure-related project |Automation experiments |
 | [Mock Exam Portal](https://github.com/GalacticGit007/Mock-Exam-Portal) | A Self-help project |
 
 ---
