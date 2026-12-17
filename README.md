@@ -29,7 +29,7 @@ No fixed destination. Just following curiosity across different areas of technol
 | Systems | Linux, Bash, System Administration |
 | Networking | Routing, Switching, Network Infrastructure |
 | Infrastructure | Docker, Kubernetes, Cloud |
-| Automation | Python, JavaScript, n8n |
+| Automation | Python, Ansible, n8n |
 | Embedded | ESP32 and hardware experiments |
 
 ---
@@ -44,7 +44,7 @@ A collection of things I've been working on, experimenting with, or exploring.
 | [SRE K3s Task Platform](https://github.com/GalacticGit007/sre-k3s-task-platform) | An infrastructure-related project |
 | [Basic Bash Scripts](https://github.com/GalacticGit007/Basic-Bash-Scripts) | Useful scripts and small experiments |
 | [n8n Queue Mode](https://github.com/GalacticGit007/n8n-queue-mode) | Automation experiments |
-| [Mock Exam Portal](https://github.com/GalacticGit007/Mock-Exam-Portal) | A JavaScript project |
+| [Mock Exam Portal](https://github.com/GalacticGit007/Mock-Exam-Portal) | A Self-help project |
 
 ---
 
@@ -55,6 +55,14 @@ Some technologies I've crossed paths with along the way.
 <div align="center">
 
   <img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,python,js,html,css,git,vscode&theme=dark" alt="Technologies explored">
+
+  <br><br>
+
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Icons8-cisco-packet-tracer.svg" height="48" alt="Cisco Packet Tracer">
+
+  <br>
+
+  <sub>Cisco Packet Tracer · Network Simulation</sub>
 
 </div>
 
